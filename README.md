@@ -7,6 +7,6 @@
 A one-line note from a neglected houseplant: polite on the surface,
 cutting underneath, grounded in one concrete detail of plant life.
 
-Run `python3 main.py`; it validates the gate (UTF-8, 1–200 characters,
+Run `python3 main.py`; it validates the gate (UTF-8, 1-200 characters,
 single line, not only whitespace) and writes the note to
 `/output/entry.txt`.
